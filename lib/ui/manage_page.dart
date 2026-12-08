@@ -98,13 +98,10 @@ class ManagePage extends ConsumerWidget {
                       physics: const NeverScrollableScrollPhysics(),
                       padding: const EdgeInsets.only(top: 2, bottom: 2),
                       buildDefaultDragHandles: false,
-                      onReorderItem: (oldIndex, newIndex) {
-                        if (oldIndex == newIndex) return;
-                        ref.read(deviceListProvider.notifier).reorder(
-                          oldIndex,
-                          oldIndex < newIndex ? newIndex + 1 : newIndex,
-                        );
-                      },
+                      // ignore: deprecated_member_use -- keep Flutter 3.38 CI compatibility
+                      onReorder: (oldIndex, newIndex) => ref
+                          .read(deviceListProvider.notifier)
+                          .reorder(oldIndex, newIndex),
                       proxyDecorator: (child, index, animation) {
                         return AnimatedBuilder(
                           animation: animation,
