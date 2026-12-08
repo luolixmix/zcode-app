@@ -1,0 +1,1319 @@
+{
+  "@@locale": "en",
+  "commonCancel": "Cancel",
+  "commonSave": "Save",
+  "commonGotIt": "Got it",
+  "manageTitle": "Devices",
+  "devicesCount": "Bound devices ({count})",
+  "importPasteTooltip": "Import via pasted link",
+  "importScanLabel": "Scan QR to import",
+  "pasteDialogTitle": "Paste control link",
+  "importButton": "Connect and import",
+  "pasteCharCount": "{used} / {max} chars",
+  "importFailed": "Import failed: link must contain sid; legacy links also need hash",
+  "manyDevicesTitle": "Quite a few devices",
+  "manyDevicesBody": "More live WebView sessions means more memory. With 6+ devices, low-RAM phones may kill the app in the background. Continue?",
+  "emptyTitle": "No devices yet",
+  "emptyBody": "Open \"Mobile Remote Control\" in ZCode on your computer, then connect by scanning the QR code or pasting the link. Import once, stays valid.",
+  "unnamedDevice": "Unnamed device",
+  "deviceAddedOn": "Added {date}",
+  "deviceV2Badge": "V2 account",
+  "menuOpenSession": "Open session",
+  "menuRename": "Rename device",
+  "menuReplace": "Replace connection",
+  "menuDelete": "Unlink device",
+  "replaceSheetTitle": "Replace control link",
+  "replaceSheetBody": "Target device: {name} · Device name and local data stay unchanged",
+  "replaceScan": "Scan new control link QR",
+  "replacePaste": "Paste new link from clipboard",
+  "replacePasteDialogTitle": "Paste the new control link",
+  "replaceDone": "Control link replaced",
+  "replaceDuplicate": "Conflicts with {name} — one computer can only be added once",
+  "renameDialogTitle": "Rename device",
+  "renameFieldLabel": "Device name",
+  "renameHint": "Add a location or purpose to tell devices apart",
+  "renameCounter": "{used} / {max}",
+  "deleteDeviceTitle": "Unlink \"{name}\"?",
+  "deleteDeviceBody": "Stored credentials and the device name will be removed on this phone. Nothing on the computer is affected.",
+  "settingsEntryTitle": "Settings",
+  "settingsEntrySubtitle": "Security · Background · Notifications · Language",
+  "settingsEntryRisk": "Notifications are limited — open Settings",
+  "scannerTitle": "Scan QR code",
+  "scannerHint": "Encrypted relay connects after scanning",
+  "scannerReplaceHint": "Scan the new QR from desktop",
+  "scannerPermTitle": "Camera unavailable",
+  "scannerPermBody": "Scanning needs camera access. Allow it for ZRemote in system settings, then come back.",
+  "scannerPermOpenSettings": "Open settings",
+  "invalidQr": "Not a valid remote-control QR code (missing sid, or legacy link missing hash)",
+  "importDuplicate": "\"{name}\" already imported; switched to it",
+  "refreshTooltip": "Refresh (reload relay page)",
+  "statusLive": "Session alive",
+  "statusError": "Connection error",
+  "statusConnecting": "Connecting",
+  "errorBannerDetail": "Auto-reload did not recover. If this keeps failing, the computer identity may have rotated — re-scan or re-import the link.",
+  "webviewIsolationUnsupportedHint": "This device's WebView does not support account isolation; multiple accounts will share the same login",
+  "retry": "Retry",
+  "sessionsPanelTooltip": "Session overview",
+  "sessionsPanelTitle": "Sessions",
+  "sessionsPanelEmpty": "No sessions on this device",
+  "sessionGroupToday": "Today",
+  "sessionGroupYesterday": "Yesterday",
+  "sessionGroupDays": "{n}d",
+  "sessionGroupThisWeek": "This week",
+  "sessionGroupLastWeek": "Last week",
+  "sessionGroupThisMonth": "This month",
+  "sessionGroupLastMonth": "Last month",
+  "sessionGroupOlder": "Older",
+  "sessionGroupPinned": "Pinned",
+  "sessionPhaseRunning": "Running",
+  "sessionPhaseCompleted": "Done",
+  "sessionPhaseFailed": "Failed",
+  "sessionTimeNow": "just now",
+  "sessionTimeMinutes": "{n}m",
+  "sessionTimeHours": "{n}h",
+  "sessionTimeDays": "{n}d",
+  "lockTitle": "ZRemote",
+  "lockActionPrimary": "Tap face / fingerprint to unlock",
+  "lockActionFallback": "or use screen lock password",
+  "lockFooter": "Credentials encrypted on this device",
+  "unlockButton": "Unlock",
+  "unlockReason": "Verify to unlock ZRemote",
+  "biometricEnableReason": "Verify to turn on the ZRemote biometric lock",
+  "biometricDisableReason": "Verify to turn off the ZRemote biometric lock",
+  "biometricUnavailableToast": "No biometrics or screen lock configured on this device",
+  "biometricNoLockToast": "No usable screen lock on this device; can't enable",
+  "biometricForceDisabledToast": "No usable screen lock remains — lock force-disabled to prevent lockout",
+  "authIncompleteToast": "Verification incomplete; switch unchanged ({error})",
+  "settingsTitle": "App settings",
+  "sectionGeneral": "General",
+  "sectionSecurity": "Security",
+  "sectionBackground": "Background",
+  "sectionNotifications": "Notifications",
+  "languageTitle": "Language",
+  "languageSystem": "Follow system",
+  "themeTitle": "Color theme",
+  "themeSystem": "Follow system",
+  "themeDark": "Dark",
+  "themeLight": "Light",
+  "biometricLockTitle": "Biometric lock",
+  "biometricLockSubtitle": "Verify on return after cold start or long absence",
+  "keepAliveTitle": "Background keep-alive channel",
+  "keepAliveOn": "Keep receiving session events in background",
+  "keepAliveOff": "May be frozen by the system in background",
+  "batteryWhitelistTitle": "Battery optimization whitelist",
+  "batteryBlocked": "Guard service restricted by the system: open the power policy and set \"No restrictions\"",
+  "batteryChecking": "Checking…",
+  "batteryNotExempt": "Not exempt: tap to request (some vendors also need auto-start allowed)",
+  "batteryExempt": "Exempted · unaffected by Doze",
+  "notifApprovalTitle": "Approval & input blockers",
+  "notifApprovalSubtitle": "High-priority popup when AI tasks need confirmation",
+  "notifCompleteTitle": "Long task completion",
+  "notifCompleteSubtitle": "Notify when a session finishes",
+  "notifFailTitle": "Task failed",
+  "notifFailSubtitle": "Notify when a session errors",
+  "notifFootnote": "Notifications are tagged with their device and session; the session you're viewing stays silent",
+  "notifChannelApproval": "Approval requests",
+  "notifChannelFail": "Task failed",
+  "notifChannelDone": "Task completed",
+  "notifSessionFallback": "Session",
+  "notifPermTitle": "[{device}] {session} needs your approval",
+  "notifPermBody": "An agent action is waiting for your approval",
+  "notifElicitTitle": "[{device}] {session} needs your input",
+  "notifElicitBody": "The agent is waiting for your answer",
+  "notifErrorTitle": "[{device}] {session} failed",
+  "notifErrorBody": "The task failed — come take a look",
+  "notifDoneTitle": "[{device}] {session} finished",
+  "notifDoneBody": "The task finished — come see the results",
+  "automationTooltip": "Automations",
+  "automationTabOffPeak": "Off-peak tasks",
+  "automationTabScheduled": "Scheduled",
+  "automationOffPeakHint": "Runs automatically while the computer is idle. Queued tasks can be paused, resumed or cancelled.",
+  "automationOfflineHint": "Device offline: list is the last snapshot, actions disabled",
+  "automationNew": "New task",
+  "automationEmptyOffPeakTitle": "No off-peak tasks",
+  "automationEmptyOffPeakBody": "Submitted prompts run whenever cloud compute frees up.",
+  "automationEmptyScheduledTitle": "No scheduled tasks",
+  "automationEmptyScheduledBody": "Run prompts automatically on a cron schedule.",
+  "automationStatusQueued": "Queued",
+  "automationStatusRunning": "Running",
+  "automationStatusPaused": "Paused",
+  "automationStatusCompleted": "Done",
+  "automationStatusFailed": "Failed",
+  "automationStatusCancelled": "Cancelled",
+  "automationQueuePosition": "Queue position {n}",
+  "automationPause": "Pause",
+  "automationResume": "Resume",
+  "automationCancel": "Cancel",
+  "automationDelete": "Delete",
+  "automationEdit": "Edit",
+  "automationRunNow": "Run now",
+  "automationRunQueued": "Queued for execution",
+  "automationRunDuplicate": "Previous run still queued",
+  "automationDeleteTitle": "Delete task",
+  "automationDeleteOffPeakBody": "This cannot be undone.",
+  "automationDeleteScheduledBody": "This cannot be undone.",
+  "automationCancelRunningBody": "This stops the running session.",
+  "automationOpFailed": "Action failed, please retry",
+  "automationSaved": "Saved",
+  "automationFormNew": "New off-peak task",
+  "automationFormEdit": "Edit task",
+  "automationKindOffPeak": "Off-peak",
+  "automationKindScheduled": "Scheduled",
+  "automationFieldTitle": "Task name",
+  "automationFieldPrompt": "Prompt / instruction",
+  "automationFieldWorkspace": "Workspace",
+  "automationFieldWorkspaceManual": "Workspace path",
+  "automationFieldSchedule": "Schedule",
+  "automationCronDaily": "Daily",
+  "automationCronCustom": "Custom",
+  "automationCronEveryHours": "Every {n} hours",
+  "automationCronWeeklyOn": "Every {weekday} at {time}",
+  "automationCronInvalid": "Invalid cron expression (5 fields: min hour day month weekday)",
+  "automationWeekdayMon": "Mon",
+  "automationWeekdayTue": "Tue",
+  "automationWeekdayWed": "Wed",
+  "automationWeekdayThu": "Thu",
+  "automationWeekdayFri": "Fri",
+  "automationWeekdaySat": "Sat",
+  "automationWeekdaySun": "Sun",
+  "automationNextRun": "Next: {time}",
+  "automationTitleRequired": "Title is required",
+  "automationPromptRequired": "Prompt is required",
+  "automationWorkspaceRequired": "Workspace is required",
+  "automationPromptTooLong": "Prompt exceeds the 4000-character limit",
+  "automationOffPeakFormHint": "The task runs in queue while this device host is idle.",
+  "automationAdvanced": "Advanced",
+  "automationPermissionMode": "Permission mode",
+  "automationFieldModel": "Model",
+  "automationFieldThoughtLevel": "Thinking level",
+  "automationReuseTemplate": "New from template",
+  "automationFailureReason": "Failure reason: {reason}",
+  "@automationFailureReason": {"description": "Failed off-peak card line (host failureReason)", "placeholders": {"reason": {"type": "String"}}},
+  "automationFilesChanged": "{n} files changed",
+  "@automationFilesChanged": {"description": "Completed off-peak card line (host filesChanged)", "placeholders": {"n": {"type": "int"}}},
+  "automationCreateLimitReached": "Automation limit reached (20). Delete unused ones first.",
+  "@automationCreateLimitReached": {"description": "createAutomation AUTOMATION_CREATE_LIMIT_REACHED snackbar"},
+  "automationCreateEligibility": "Not currently eligible for idle-time tasks",
+  "@automationCreateEligibility": {"description": "createTask errorCategory eligibility_3101 snackbar"},
+  "automationCreateQuota": "Ticket quota unavailable, try again later",
+  "@automationCreateQuota": {"description": "createTask errorCategory quota_3103 snackbar"},
+  "automationCreateValidation": "Validation failed, please check the form",
+  "@automationCreateValidation": {"description": "createTask errorCategory client_validation snackbar"},
+  "automationCreateNetwork": "Network issue, please retry",
+  "@automationCreateNetwork": {"description": "createTask errorCategory network snackbar"},
+  "presetLabel": "Presets",
+  "presetBuildClean": "Build artifact cleanup",
+  "dialNextCountdown": "Next in {duration}",
+  "dialTodayCount": "{count} scheduled today",
+  "dialNoSchedule": "No schedules",
+  "claimEntryTooltip": "Claim plans",
+  "@claimEntryTooltip": {
+    "description": "Session toolbar entry to the claim page"
+  },
+  "claimScopeLabel": "Benefit credited to",
+  "@claimScopeLabel": {
+    "description": "Claim page ready list header: device the benefits are credited to"
+  },
+  "claimEmpty": "No claimable plans right now",
+  "@claimEmpty": {
+    "description": "Claim page empty state title"
+  },
+  "claimEmptyHint": "If any account on this device has already claimed, or the activity hasn't started / has ended, you'll also see this.",
+  "@claimEmptyHint": {
+    "description": "Claim page empty state ambiguity hint (preview empty may mean already claimed)"
+  },
+  "claimAction": "Claim",
+  "@claimAction": {
+    "description": "Claim button on plan card"
+  },
+  "claimRefresh": "Refresh",
+  "@claimRefresh": {
+    "description": "Claim page appbar refresh button"
+  },
+  "claimUnavailable": "Activity not available",
+  "@claimUnavailable": {
+    "description": "Snackbar when captcha config disabled or entry unavailable"
+  },
+  "claimCaptchaFallbackTitle": "Verification needed",
+  "@claimCaptchaFallbackTitle": {
+    "description": "Fallback dialog title when traceless captcha failed"
+  },
+  "claimCaptchaFallbackBody": "Automatic verification failed. Tap the back button (top-left) to return to the remote page, then tap Claim on the activity banner at the bottom of the page and finish the slider check.",
+  "@claimCaptchaFallbackBody": {
+    "description": "Fallback dialog body: manual claim via official banner on the remote page"
+  },
+  "claimSuccessTitle": "You now have access to {plan}",
+  "@claimSuccessTitle": {
+    "description": "Ticket dialog title",
+    "placeholders": {
+      "plan": {
+        "type": "String"
+      }
+    }
+  },
+  "claimSuccessReady": "{list} is ready to use.",
+  "@claimSuccessReady": {
+    "description": "Ticket dialog description when already effective",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "claimSuccessPending": "{list} will be available on {time}.",
+  "@claimSuccessPending": {
+    "description": "Ticket dialog description when starts later",
+    "placeholders": {
+      "list": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "claimTicketAmountUnit": "Tokens",
+  "@claimTicketAmountUnit": {
+    "description": "Ticket amount row unit suffix"
+  },
+  "claimTicketBenefitDaily": "{model} daily {amount} {unit}",
+  "@claimTicketBenefitDaily": {
+    "description": "Ticket benefit line, daily period",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "claimTicketBenefit": "{model} {amount} {unit}",
+  "@claimTicketBenefit": {
+    "description": "Ticket benefit line",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      },
+      "amount": {
+        "type": "String"
+      },
+      "unit": {
+        "type": "String"
+      }
+    }
+  },
+  "claimTicketEndsAt": "Valid until {time}",
+  "@claimTicketEndsAt": {
+    "description": "Ticket validity line",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "claimReplayTooltip": "Replay ticket animation",
+  "@claimReplayTooltip": {
+    "description": "Ticket replay button tooltip"
+  },
+  "claimGotIt": "Got it",
+  "@claimGotIt": {
+    "description": "Acknowledge button in claim result dialogs"
+  },
+  "claimCode1001": "Plan not found",
+  "@claimCode1001": {
+    "description": "Claim failure code 1001"
+  },
+  "claimCode1002": "This activity has ended or isn't claimable yet",
+  "@claimCode1002": {
+    "description": "Claim failure code 1002"
+  },
+  "claimCode1003": "You've already claimed this plan",
+  "@claimCode1003": {
+    "description": "Claim failure code 1003"
+  },
+  "claimCode1004": "Your account or client version doesn't meet the claim requirements",
+  "@claimCode1004": {
+    "description": "Claim failure code 1004"
+  },
+  "claimCode1005": "Today's claim quota is used up",
+  "@claimCode1005": {
+    "description": "Claim failure code 1005 (quota exhausted; retry hint appended separately)"
+  },
+  "claimCode3001": "Invalid claim parameters, refresh and try again",
+  "@claimCode3001": {
+    "description": "Claim failure code 3001"
+  },
+  "claimCode3007": "Captcha verification failed, please try again",
+  "@claimCode3007": {
+    "description": "Claim failure code 3007"
+  },
+  "claimCode401": "Please log in first, then come back to claim",
+  "@claimCode401": {
+    "description": "Claim failure code 401"
+  },
+  "claimFailedGeneric": "Claim failed, try again later",
+  "@claimFailedGeneric": {
+    "description": "Generic claim failure text (unknown code / snackbar)"
+  },
+  "claimFailedTitle": "Claim failed",
+  "@claimFailedTitle": {
+    "description": "Claim failure dialog title"
+  },
+  "claimRetryAt": "Retry after {time}",
+  "@claimRetryAt": {
+    "description": "1005 same-day retry hint with formatted time",
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "claimRetryTomorrow": "Try again tomorrow",
+  "@claimRetryTomorrow": {
+    "description": "1005 cross-day retry hint"
+  },
+  "claimDeviceNotReady": "Device not ready — check the connection and try again",
+  "@claimDeviceNotReady": {
+    "description": "Claim page error state when bridge not ready / timed out"
+  },
+  "claimServiceUnavailable": "Page service is temporarily unavailable — try again shortly",
+  "@claimServiceUnavailable": {
+    "description": "Claim page error when session is live but page fiber services are still reloading (e.g. right after a successful claim)"
+  },
+  "telemetryBound": "Devices",
+  "@telemetryBound": {
+    "description": "Telemetry banner: bound devices label"
+  },
+  "telemetryOnlineUnit": "online",
+  "@telemetryOnlineUnit": {
+    "description": "Telemetry banner: online unit label"
+  },
+  "telemetryOnlineCount": "{n} online",
+  "@telemetryOnlineCount": {
+    "description": "Telemetry banner: online unit",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "telemetryUnread": "Unread",
+  "@telemetryUnread": {
+    "description": "Telemetry banner / device metric cell: unread label"
+  },
+  "telemetryUnreadUnit": "pending review",
+  "@telemetryUnreadUnit": {
+    "description": "Telemetry banner: unread unit label"
+  },
+  "telemetryUnreadCount": "{n} pending review",
+  "@telemetryUnreadCount": {
+    "description": "Unread count unit text",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "pairedHostsSection": "Bound devices ({count})",
+  "@pairedHostsSection": {
+    "description": "Section header for paired host devices list",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "metricUnreadZero": "0 pending",
+  "@metricUnreadZero": {
+    "description": "Device metric cell: zero unread"
+  },
+  "metricCredentials": "Credentials",
+  "@metricCredentials": {
+    "description": "Device metric cell: credentials label"
+  },
+  "chipOnline": "Online",
+  "@chipOnline": {
+    "description": "Device card status chip: online"
+  },
+  "chipOffline": "Offline",
+  "@chipOffline": {
+    "description": "Device card status chip: offline"
+  },
+  "addDeviceCardTitle": "Add device",
+  "@addDeviceCardTitle": {
+    "description": "Dashed add-device card title / import sheet heading"
+  },
+  "addDeviceCardSub": "Scan a QR code or import a link from the clipboard",
+  "@addDeviceCardSub": {
+    "description": "Dashed add-device card subtitle"
+  },
+  "importSheetScanSub": "The pairing QR code generated on the computer",
+  "@importSheetScanSub": {
+    "description": "Import sheet: scan entry subtitle"
+  },
+  "importSheetPasteSub": "Read the control link from the clipboard (supports 3.16.1 V2 links)",
+  "@importSheetPasteSub": {
+    "description": "Import sheet: paste entry subtitle"
+  },
+  "pasteDialogSub": "Paste the control link generated on your computer — import once, stays valid",
+  "@pasteDialogSub": {
+    "description": "Paste dialog subtitle"
+  },
+  "pasteFieldLabel": "Link",
+  "@pasteFieldLabel": {
+    "description": "Paste dialog input label"
+  },
+  "pasteValidFormat": "Link verified",
+  "@pasteValidFormat": {
+    "description": "Paste dialog live validation chip"
+  },
+  "pasteFieldHint": "https://zcode.z.ai/remote/v4?sid=...&hash=... (legacy) or ?app_version=3.16.1&sid=... (V2)",
+  "@pasteFieldHint": {
+    "description": "Paste dialog input hint showing legacy and V2 link shapes"
+  },
+  "v2LoginHint": "V2 link recognized; sign in on the page after opening",
+  "@v2LoginHint": {
+    "description": "Paste dialog validation chip for V2 links"
+  },
+  "automationCenterTitle": "Automation",
+  "@automationCenterTitle": {
+    "description": "Automation page appbar title"
+  },
+  "automationScopeLabel": "Target device",
+  "@automationScopeLabel": {
+    "description": "Scope dock label on automation page"
+  },
+  "automationRelayOnline": "relay online",
+  "@automationRelayOnline": {
+    "description": "Scope dock tag: relay online"
+  },
+  "automationRelayOffline": "relay offline",
+  "@automationRelayOffline": {
+    "description": "Scope dock tag: relay offline"
+  },
+  "automationPolicyTitle": "Off-peak task queue",
+  "@automationPolicyTitle": {
+    "description": "Policy banner title on off-peak tab"
+  },
+  "automationQueueTitle": "Queue ({n})",
+  "@automationQueueTitle": {
+    "description": "Off-peak section head with count",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "automationQueueBadge": "Pending",
+  "@automationQueueBadge": {
+    "description": "Off-peak section head badge when tasks pending"
+  },
+  "automationPlansTitle": "Plans ({n})",
+  "@automationPlansTitle": {
+    "description": "Scheduled section head with count",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "automationDockOffPeak": "New off-peak task for {name}",
+  "@automationDockOffPeak": {
+    "description": "Bottom dock button on off-peak tab",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "automationDockScheduled": "New schedule for {name}",
+  "@automationDockScheduled": {
+    "description": "Bottom dock button on scheduled tab",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "formTargetLabel": "Target workstation (device-scoped)",
+  "@formTargetLabel": {
+    "description": "Form target-device lock card label"
+  },
+  "advPermissionDesc": "Approval scope on the host",
+  "@advPermissionDesc": {
+    "description": "Advanced row: permission mode description"
+  },
+  "advModelDesc": "Follows host subscription",
+  "@advModelDesc": {
+    "description": "Advanced row: model description"
+  },
+  "advThoughtDesc": "Follows host default",
+  "@advThoughtDesc": {
+    "description": "Advanced row: thought level description"
+  },
+  "automationFieldTitleHint": "Task name…",
+  "@automationFieldTitleHint": {
+    "description": "Form title input hint"
+  },
+  "automationCronInterpreted": "Interpreted: {value}",
+  "@automationCronInterpreted": {
+    "description": "Cron interpreter bar with humanized text",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "sectionAppearance": "Appearance",
+  "@sectionAppearance": {
+    "description": "Settings section: appearance"
+  },
+  "sectionSecurityKeepalive": "Security & background",
+  "@sectionSecurityKeepalive": {
+    "description": "Settings section: security + keepalive"
+  },
+  "settingsExemptBadge": "Exempt ✓",
+  "@settingsExemptBadge": {
+    "description": "Battery whitelist row: exempt badge"
+  },
+  "sessionsPanelSubtitle": "{name} · {n} sessions",
+  "@sessionsPanelSubtitle": {
+    "description": "Session panel sheet subtitle",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "sessionsPanelCount": "{n} sessions",
+  "@sessionsPanelCount": {
+    "description": "Session panel sheet subtitle without device",
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "claimActionBusy": "Claiming…",
+  "@claimActionBusy": {
+    "description": "Claim hero button label while claim in flight"
+  },
+  "smartClipDetected": "Valid relay credential detected in clipboard",
+  "@smartClipDetected": {
+    "description": "Smart clipboard pill: detected valid relay credential"
+  },
+  "smartClipAction": "Fill now",
+  "@smartClipAction": {
+    "description": "Smart clipboard pill action"
+  },
+  "pasteChannelChip": "Encrypted relay channel",
+  "@pasteChannelChip": {
+    "description": "Paste dialog header hw-chip label"
+  },
+  "renameSubtitle": "Only changes the display name on this phone; pairing and data are untouched",
+  "@renameSubtitle": {
+    "description": "Rename sheet subtitle"
+  },
+  "renameSave": "Save changes",
+  "@renameSave": {
+    "description": "Rename sheet confirm button"
+  },
+  "replaceScanSub": "The new QR code generated on the computer",
+  "@replaceScanSub": {
+    "description": "Replace option subtitle: scan"
+  },
+  "replacePasteSub": "Parse an https://… credential",
+  "@replacePasteSub": {
+    "description": "Replace option subtitle: paste"
+  },
+  "deleteConfirmAction": "Unlink & disconnect",
+  "@deleteConfirmAction": {
+    "description": "Unlink confirm button"
+  },
+  "scannerPrimaryHint": "Align with the QR code shown on the computer",
+  "@scannerPrimaryHint": {
+    "description": "Scanner primary hint line"
+  },
+  "sessionTitleTooltip": "Current device: {name} · Tap to go back to devices",
+  "@sessionTitleTooltip": {
+    "description": "Session appbar title tooltip",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "automationFormNewScheduled": "New scheduled task",
+  "@automationFormNewScheduled": {
+    "description": "Scheduled form appbar title"
+  },
+  "automationFieldTitleScheduled": "Plan name",
+  "@automationFieldTitleScheduled": {
+    "description": "Scheduled form title label"
+  },
+  "automationFieldTitleHintScheduled": "Enter plan name…",
+  "@automationFieldTitleHintScheduled": {
+    "description": "Scheduled form title placeholder"
+  },
+  "automationFieldPromptScheduled": "Script to run",
+  "@automationFieldPromptScheduled": {
+    "description": "Scheduled form prompt label"
+  },
+  "presetGitBackup": "Git full backup",
+  "@presetGitBackup": {
+    "description": "Off-peak preset: git backup"
+  },
+  "presetSecurityAudit": "Security vulnerability audit",
+  "@presetSecurityAudit": {
+    "description": "Off-peak preset: security audit"
+  },
+  "claimLimitedTag": "Device-scoped limited voucher",
+  "@claimLimitedTag": {
+    "description": "Claim hero badge tag"
+  },
+  "repoPrefix": "Official open-source repo",
+  "@repoPrefix": {
+    "description": "Settings repo footer prefix"
+  },
+  "automationCronWeekdays": "Weekdays",
+  "@automationCronWeekdays": {
+    "description": "Cron preset segment: weekdays"
+  },
+  "automationCronWeekend": "Weekend",
+  "@automationCronWeekend": {
+    "description": "Cron preset segment: weekend"
+  },
+  "automationCronHourly": "Hourly",
+  "@automationCronHourly": {
+    "description": null
+  },
+  "automationCronWeekdaysOn": "Weekdays at {time}",
+  "@automationCronWeekdaysOn": {
+    "description": null
+  },
+  "automationCronWeekendOn": "Weekends at {time}",
+  "@automationCronWeekendOn": {
+    "description": null
+  },
+  "countdownHm": "{h}h {m}m",
+  "@countdownHm": {
+    "description": null
+  },
+  "countdownM": "{m}m",
+  "@countdownM": {
+    "description": null
+  },
+  "countdownLt1": "<1m",
+  "@countdownLt1": {
+    "description": null
+  },
+  "usageRefresh": "Refresh",
+  "@usageRefresh": {
+    "description": null
+  },
+  "usageSummaryTotalTokens": "Lifetime tokens",
+  "@usageSummaryTotalTokens": {
+    "description": null
+  },
+  "usageSummaryPeakDay": "Peak day",
+  "@usageSummaryPeakDay": {
+    "description": null
+  },
+  "usageSummaryLongestSession": "Longest session",
+  "@usageSummaryLongestSession": {
+    "description": null
+  },
+  "usageSummaryCurrentStreak": "Current streak",
+  "@usageSummaryCurrentStreak": {
+    "description": null
+  },
+  "usageSummaryLongestStreak": "Longest streak",
+  "@usageSummaryLongestStreak": {
+    "description": null
+  },
+  "usageSummaryFavoriteModel": "Top model",
+  "@usageSummaryFavoriteModel": {
+    "description": null
+  },
+  "usageHeatmapTitle": "Activity heatmap",
+  "@usageHeatmapTitle": {
+    "description": null
+  },
+  "usageHeatmapLess": "Less",
+  "@usageHeatmapLess": {
+    "description": null
+  },
+  "usageHeatmapMore": "More",
+  "@usageHeatmapMore": {
+    "description": null
+  },
+  "usageHeatmapDowMon": "Mo",
+  "@usageHeatmapDowMon": {
+    "description": null
+  },
+  "usageHeatmapDowTue": "Tu",
+  "@usageHeatmapDowTue": {
+    "description": null
+  },
+  "usageHeatmapDowWed": "We",
+  "@usageHeatmapDowWed": {
+    "description": null
+  },
+  "usageHeatmapDowThu": "Th",
+  "@usageHeatmapDowThu": {
+    "description": null
+  },
+  "usageHeatmapDowFri": "Fr",
+  "@usageHeatmapDowFri": {
+    "description": null
+  },
+  "usageHeatmapDowSat": "Sa",
+  "@usageHeatmapDowSat": {
+    "description": null
+  },
+  "usageHeatmapDowSun": "Su",
+  "@usageHeatmapDowSun": {
+    "description": null
+  },
+  "usageTrendTitle": "Daily model usage",
+  "@usageTrendTitle": {
+    "description": null
+  },
+  "usageShareTitle": "Model share",
+  "@usageShareTitle": {
+    "description": null
+  },
+  "usageOther": "Other",
+  "@usageOther": {
+    "description": null
+  },
+  "usageRange7d": "7 days",
+  "@usageRange7d": {
+    "description": null
+  },
+  "usageRange30d": "30 days",
+  "@usageRange30d": {
+    "description": null
+  },
+  "usageEmptyTitle": "No usage yet",
+  "@usageEmptyTitle": {
+    "description": null
+  },
+  "usageEmptyDesc": "Stats will appear once you start using ZCode",
+  "@usageEmptyDesc": {
+    "description": null
+  },
+  "usageSectionUnavailable": "Stats unavailable",
+  "@usageSectionUnavailable": {
+    "description": null
+  },
+  "usageDayTotalTokens": "Day tokens",
+  "@usageDayTotalTokens": {
+    "description": null
+  },
+  "usageDayTurns": "Turns",
+  "@usageDayTurns": {
+    "description": null
+  },
+  "usageDayToolCalls": "Tool calls",
+  "@usageDayToolCalls": {
+    "description": null
+  },
+  "usageDayModels": "By model",
+  "@usageDayModels": {
+    "description": null
+  },
+    "usageDayPrev": "Previous day",
+  "@usageDayPrev": {
+    "description": "Day detail sheet: step to previous day"
+  },
+  "usageDayNext": "Next day",
+  "@usageDayNext": {
+    "description": "Day detail sheet: step to next day"
+  },
+"usageDayNoUsage": "No usage this day",
+  "@usageDayNoUsage": {
+    "description": null
+  },
+  "usageDaysCount": "{count} d",
+  "@usageDaysCount": {
+    "description": null,
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "usageDurH": "h",
+  "@usageDurH": {
+    "description": null
+  },
+  "usageDurM": "m",
+  "@usageDurM": {
+    "description": null
+  },
+  "usageDurS": "s",
+  "@usageDurS": {
+    "description": null
+  },
+  "usageLoadFailed": "Failed to load usage",
+  "@usageLoadFailed": {
+    "description": null
+  },
+  "usageServiceUnavailable": "Page services unavailable",
+  "@usageServiceUnavailable": {
+    "description": null
+  },
+  "usageDeviceNotReady": "Device not ready. Check the connection",
+  "@usageDeviceNotReady": {
+    "description": null
+  },
+  "sessionNotReadyHint": "Select a computer on the page and open a session first",
+  "@sessionNotReadyHint": {
+    "description": "Shown when the page has not entered a workspace yet"
+  },
+  "toolboxTitle": "Toolbox",
+  "@toolboxTitle": {
+    "description": "Title of side panel toolbox drawer"
+  },
+  "toolboxSubtitle": "Extensions & Tools",
+  "@toolboxSubtitle": {
+    "description": "Subtitle of side panel toolbox drawer"
+  },
+  "toolboxAutomation": "Automation",
+  "@toolboxAutomation": {
+    "description": "Toolbox card title for automation"
+  },
+  "toolboxAutomationDesc": "Scheduled tasks & dispatch",
+  "@toolboxAutomationDesc": {
+    "description": "Toolbox card description for automation"
+  },
+  "toolboxClaim": "Perks Center",
+  "@toolboxClaim": {
+    "description": "Toolbox card title for claim"
+  },
+  "toolboxClaimDesc": "Event rewards & tokens",
+  "@toolboxClaimDesc": {
+    "description": "Toolbox card description for claim"
+  },
+  "toolboxClaimReady": "Available",
+  "@toolboxClaimReady": {
+    "description": "Badge when claims are ready"
+  },
+  "toolboxQueued": "{count} queued",
+  "@toolboxQueued": {
+    "description": "Queued automation count badge",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "toolboxUsage": "Usage",
+  "@toolboxUsage": {
+    "description": "Toolbox card title for usage stats"
+  },
+  "toolboxUsageDesc": "App usage stats",
+  "@toolboxUsageDesc": {
+    "description": "Toolbox card description for usage stats"
+  },
+  "toolboxModel": "Models",
+  "@toolboxModel": {
+    "description": "Toolbox card title for model settings"
+  },
+  "toolboxModelDesc": "Providers & plan connections",
+  "@toolboxModelDesc": {
+    "description": "Toolbox card description for model settings"
+  },
+  "modelRefresh": "Refresh",
+  "@modelRefresh": {
+    "description": "Model settings page refresh action"
+  },
+  "modelLoadFailed": "Failed to load",
+  "@modelLoadFailed": {
+    "description": "Model settings load error title (remote business error)"
+  },
+  "modelServiceUnavailable": "Page service unavailable",
+  "@modelServiceUnavailable": {
+    "description": "Model settings error when page service container is reloading while LED live"
+  },
+  "modelDeviceNotReady": "Device not ready",
+  "@modelDeviceNotReady": {
+    "description": "Model settings offline banner / error when device not live"
+  },
+  "modelConnSectionTitle": "Plan Connections",
+  "@modelConnSectionTitle": {
+    "description": "Connections section title"
+  },
+  "modelConnPersonal": "Personal Plan",
+  "@modelConnPersonal": {
+    "description": "Connection kind label: individual coding plan"
+  },
+  "modelConnTeam": "Team Plan",
+  "@modelConnTeam": {
+    "description": "Connection kind label: team coding plan"
+  },
+  "modelConnStart": "Starter Plan",
+  "@modelConnStart": {
+    "description": "Connection kind label: start plan"
+  },
+  "modelConnOffPeak": "Off-Peak Plan",
+  "@modelConnOffPeak": {
+    "description": "Connection kind label: off-peak plan"
+  },
+  "modelConnCurrent": "Current",
+  "@modelConnCurrent": {
+    "description": "Badge for the currently selected connection"
+  },
+  "modelConnUnavailable": "Unavailable",
+  "@modelConnUnavailable": {
+    "description": "Badge for a connection whose account state is unavailable"
+  },
+  "modelConnNone": "No plan connected",
+  "@modelConnNone": {
+    "description": "Empty state text when no plan connection exists"
+  },
+  "modelConnLoadFailed": "Failed to read connection selection; current badges may be stale",
+  "@modelConnLoadFailed": {
+    "description": "Footnote when setting.get degraded"
+  },
+  "modelProvidersSectionTitle": "Providers",
+  "@modelProvidersSectionTitle": {
+    "description": "Providers section title"
+  },
+  "modelProvidersEmpty": "No providers",
+  "@modelProvidersEmpty": {
+    "description": "Empty state for provider list / model list"
+  },
+  "modelProviderModelsCount": "{count} models",
+  "@modelProviderModelsCount": {
+    "description": "Provider row subtitle: model count",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "modelProviderDisabled": "Disabled",
+  "@modelProviderDisabled": {
+    "description": "Badge for a disabled provider"
+  },
+  "modelProviderUnavailable": "Unavailable",
+  "@modelProviderUnavailable": {
+    "description": "Badge for an unavailable provider (account state)"
+  },
+  "modelDetailBaseUrl": "Endpoint",
+  "@modelDetailBaseUrl": {
+    "description": "Provider detail sheet: base URL label"
+  },
+  "modelDetailKeySuffix": "API Key",
+  "@modelDetailKeySuffix": {
+    "description": "Provider detail sheet: API key suffix label"
+  },
+  "modelDetailModels": "Models",
+  "@modelDetailModels": {
+    "description": "Provider detail sheet: models list label"
+  },
+  "modelTestConnection": "Test",
+  "@modelTestConnection": {
+    "description": "Per-model connectivity test button"
+  },
+  "modelTestOk": "OK",
+  "@modelTestOk": {
+    "description": "Connectivity test success chip"
+  },
+  "modelTestFail": "Failed",
+  "@modelTestFail": {
+    "description": "Connectivity test failure chip"
+  },
+  "modelTestNoWorkspace": "An open workspace is required to test connectivity",
+  "@modelTestNoWorkspace": {
+    "description": "Footnote when no host workspace path is available for testing"
+  },
+  "modelPlanActive": "Plan active",
+  "@modelPlanActive": {
+    "description": "Model settings plan panel"
+  },
+  "modelPlanLoadFailed": "Failed to load plan info",
+  "@modelPlanLoadFailed": {
+    "description": "Model settings plan panel"
+  },
+  "modelQuotaFiveHour": "5-hour quota",
+  "@modelQuotaFiveHour": {
+    "description": "Model settings plan panel"
+  },
+  "modelQuotaWeek": "Weekly quota",
+  "@modelQuotaWeek": {
+    "description": "Model settings plan panel"
+  },
+  "modelQuotaToolCalls": "Tool calls",
+  "@modelQuotaToolCalls": {
+    "description": "Model settings plan panel"
+  },
+  "modelQuotaMcp": "ZCode MCP",
+  "@modelQuotaMcp": {
+    "description": "Model settings plan panel"
+  },
+  "modelQuotaOther": "Other quota",
+  "@modelQuotaOther": {
+    "description": "Model settings plan panel"
+  },
+  "modelModelToggleFailed": "Failed to save model state; reverted",
+  "@modelModelToggleFailed": {
+    "description": "Toast when model enable toggle fails"
+  },
+  "modelProviderAdd": "Add provider",
+  "@modelProviderAdd": {
+    "description": "Add-provider entry tile under providers section / sheet title"
+  },
+  "modelProviderNameHint": "Provider name",
+  "@modelProviderNameHint": {
+    "description": "Provider name input hint"
+  },
+  "modelProviderNameRequired": "Enter a provider name",
+  "@modelProviderNameRequired": {
+    "description": "Validation when provider name is empty"
+  },
+  "modelProviderCreateAction": "Create",
+  "@modelProviderCreateAction": {
+    "description": "Custom provider create button"
+  },
+  "modelTemplateGroupZhipu": "Zhipu family",
+  "@modelTemplateGroupZhipu": {
+    "description": "Template group label: Zhipu family templates"
+  },
+  "modelTemplateGroupOther": "Others",
+  "@modelTemplateGroupOther": {
+    "description": "Template group label: other templates"
+  },
+  "modelEditProvider": "Edit provider",
+  "@modelEditProvider": {
+    "description": "Edit provider entry tile / sheet title"
+  },
+  "modelProviderKeyHint": "New API key (leave empty to keep)",
+  "@modelProviderKeyHint": {
+    "description": "New API key input hint (write-only)"
+  },
+  "modelProviderBaseUrlHint": "Base URL",
+  "@modelProviderBaseUrlHint": {
+    "description": "Base URL input hint"
+  },
+  "modelProviderApiFormat": "API protocol",
+  "@modelProviderApiFormat": {
+    "description": "API protocol selector label"
+  },
+  "modelProviderSaved": "Saved",
+  "@modelProviderSaved": {
+    "description": "Toast when provider edit saved"
+  },
+  "modelProviderSaveFailed": "Save failed; try again",
+  "@modelProviderSaveFailed": {
+    "description": "Toast when provider edit save failed / receipt unusable"
+  },
+  "modelProviderDeleteAction": "Delete provider",
+  "@modelProviderDeleteAction": {
+    "description": "Delete provider row / confirm action"
+  },
+  "modelProviderDeleteTitle": "Delete provider?",
+  "@modelProviderDeleteTitle": {
+    "description": "Delete provider confirm dialog title"
+  },
+  "modelProviderDeleteBody": "“{name}” and its model config will be removed from this device.",
+  "@modelProviderDeleteBody": {
+    "description": "Delete provider confirm dialog body",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "modelProviderDeleteFailed": "Delete failed; try again",
+  "@modelProviderDeleteFailed": {
+    "description": "Toast when provider delete failed"
+  },
+  "modelAddModel": "Add model",
+  "@modelAddModel": {
+    "description": "Add-model row in provider detail / dialog title"
+  },
+  "modelDraftEditTitle": "Edit model settings",
+  "@modelDraftEditTitle": {
+    "description": "Model parameter sheet title in edit mode"
+  },
+  "modelDraftSmartConfig": "Smart configuration",
+  "@modelDraftSmartConfig": {
+    "description": "Follow-recommended-config switch label"
+  },
+  "modelDraftSmartConfigHelp": "Matches recommended configuration using the model ID, Base URL, and API format. ZCode continually updates recommendations and automatically syncs them to you.\nWhen you manually change a setting, that setting becomes manually managed and stops following recommendation updates; other settings remain managed by smart configuration.",
+  "@modelDraftSmartConfigHelp": {
+    "description": "Help text under the smart-config switch"
+  },
+  "modelDraftModelId": "Model ID",
+  "@modelDraftModelId": {
+    "description": "Model ID field label / hint"
+  },
+  "modelDraftContextWindow": "Context window",
+  "@modelDraftContextWindow": {
+    "description": "Context window field label"
+  },
+  "modelDraftContextWindowHelp": "The context capacity the model can process at once, in tokens. ZCode uses this to manage context.\nDo not exceed the model's actual limit.",
+  "@modelDraftContextWindowHelp": {
+    "description": "Help text under the context window field"
+  },
+  "modelDraftContextWindowBadge": "Context window: {value}",
+  "@modelDraftContextWindowBadge": {
+    "description": "Model row badge for the effective context window",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "modelDraftMaxOutputTokens": "Max output tokens",
+  "@modelDraftMaxOutputTokens": {
+    "description": "Max output tokens field label"
+  },
+  "modelDraftMaxOutputTokensHelp": "The maximum number of tokens a single model request may generate.\nDo not exceed the model's actual limit.",
+  "@modelDraftMaxOutputTokensHelp": {
+    "description": "Help text under the max output tokens field"
+  },
+  "modelDraftInputModalities": "Input types",
+  "@modelDraftInputModalities": {
+    "description": "Input modalities section label"
+  },
+  "modelDraftInputModalitiesHelp": "Set the content types the model can receive:\n- Text: Receives text content. Required.\n- Images: Receives image content.\n- Video: Receives video content.\n- PDF: Receives PDF documents directly.",
+  "@modelDraftInputModalitiesHelp": {
+    "description": "Help text under the input modalities chips"
+  },
+  "modelModalityText": "Text",
+  "@modelModalityText": {
+    "description": "Input modality: text"
+  },
+  "modelModalityImage": "Image",
+  "@modelModalityImage": {
+    "description": "Input modality: image"
+  },
+  "modelModalityVideo": "Video",
+  "@modelModalityVideo": {
+    "description": "Input modality: video"
+  },
+  "modelModalityPdf": "PDF",
+  "@modelModalityPdf": {
+    "description": "Input modality: PDF"
+  },
+  "modelDraftCapabilities": "Model capabilities",
+  "@modelDraftCapabilities": {
+    "description": "Model capabilities section label"
+  },
+  "modelDraftCapabilitiesHelp": "- Structured output: Supports JSON Schema constraints on output fields, types, and structure.\n- Native web search: Supports the model API's built-in web search capability.\n- Mid-conversation system messages: Supports inserting system instructions during a conversation.\nDo not enable capabilities the model does not support.",
+  "@modelDraftCapabilitiesHelp": {
+    "description": "Help text under the capability chips"
+  },
+  "modelDraftCapabilityJsonSchema": "Structured output",
+  "@modelDraftCapabilityJsonSchema": {
+    "description": "Capability: structured output"
+  },
+  "modelDraftCapabilityWebSearch": "Native web search",
+  "@modelDraftCapabilityWebSearch": {
+    "description": "Capability: native web search"
+  },
+  "modelDraftCapabilityMidSystem": "Mid-conversation system messages",
+  "@modelDraftCapabilityMidSystem": {
+    "description": "Capability: mid-conversation system messages"
+  },
+  "modelDraftReasoning": "Reasoning settings",
+  "@modelDraftReasoning": {
+    "description": "Reasoning section label"
+  },
+  "modelDraftReasoningLevels": "Reasoning levels (low to high)",
+  "@modelDraftReasoningLevels": {
+    "description": "Reasoning levels list label"
+  },
+  "modelDraftReasoningLevelsHelp": "Set the reasoning levels available in chat. They must be ordered from lowest to highest reasoning effort.\nDo not configure reasoning levels the model does not support.",
+  "@modelDraftReasoningLevelsHelp": {
+    "description": "Help text under the reasoning levels editor"
+  },
+  "modelDraftReasoningLevelAdd": "Add reasoning level",
+  "@modelDraftReasoningLevelAdd": {
+    "description": "Add-reasoning-level action"
+  },
+  "modelDraftReasoningMapping": "Reasoning parameter mapping",
+  "@modelDraftReasoningMapping": {
+    "description": "Reasoning level parameter mapping label"
+  },
+  "modelDraftRestoreDefault": "Restore default",
+  "@modelDraftRestoreDefault": {
+    "description": "Restore-default action in the model sheet"
+  },
+  "modelDraftOverridden": "Overridden",
+  "@modelDraftOverridden": {
+    "description": "Badge marking a field manually overridden"
+  },
+  "modelDraftInvalidId": "Model ID is required",
+  "@modelDraftInvalidId": {
+    "description": "Validation: model ID required"
+  },
+  "modelDraftInvalidContextWindow": "Context window must be a positive integer",
+  "@modelDraftInvalidContextWindow": {
+    "description": "Validation: context window must be a positive integer"
+  },
+  "modelDraftInvalidMaxOutputTokens": "Max output tokens must be a positive integer",
+  "@modelDraftInvalidMaxOutputTokens": {
+    "description": "Validation: max output tokens must be a positive integer"
+  },
+  "modelDraftInvalidInputModalities": "Text input type is required",
+  "@modelDraftInvalidInputModalities": {
+    "description": "Validation: text input type required"
+  },
+  "modelDraftInvalidReasoningLevelValues": "Reasoning levels cannot be empty or duplicated",
+  "@modelDraftInvalidReasoningLevelValues": {
+    "description": "Validation: reasoning levels empty or duplicated"
+  },
+  "modelDraftInvalidReasoningLevelMap": "Reasoning parameter mapping is invalid",
+  "@modelDraftInvalidReasoningLevelMap": {
+    "description": "Validation: reasoning parameter mapping invalid"
+  },
+  "modelModelIncomplete": "Model configuration is incomplete",
+  "@modelModelIncomplete": {
+    "description": "Inline hint under a model row whose config is incomplete"
+  },
+  "modelModelSaveFailed": "Save failed. Please try again.",
+  "@modelModelSaveFailed": {
+    "description": "Toast / inline error when model draft save failed"
+  },
+  "modelModelAdded": "Model added",
+  "@modelModelAdded": {
+    "description": "Toast when model added"
+  },
+  "modelModelDeleteAction": "Delete",
+  "@modelModelDeleteAction": {
+    "description": "Delete-model confirm action"
+  },
+  "modelModelDeleteTitle": "Delete model?",
+  "@modelModelDeleteTitle": {
+    "description": "Delete-model confirm dialog title"
+  },
+  "modelModelDeleteBody": "“{model}” will be removed from this provider.",
+  "@modelModelDeleteBody": {
+    "description": "Delete-model confirm dialog body",
+    "placeholders": {
+      "model": {
+        "type": "String"
+      }
+    }
+  },
+  "modelModelDeleted": "Model deleted",
+  "@modelModelDeleted": {
+    "description": "Toast when model deleted"
+  },
+  "modelModelDeleteFailed": "Failed to delete model",
+  "@modelModelDeleteFailed": {
+    "description": "Toast when model delete failed"
+  }
+}
