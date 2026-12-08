@@ -1,43 +1,107 @@
-# ZLink (`zcode-app`)
+<div align="center">
 
-基于 [pjpv/zremote](https://github.com/pjpv/zremote) 二次开发的 **ZLink**（ZCode 桌面端远程控制伴侣 App）：保留上游全部功能与底层通信能力，将全套界面重构为**苹果原生极简风（Apple Native Minimalist）**。
+<img src="docs/zlink-icon.png" width="96" height="96" alt="ZLink Logo" />
 
-## 界面与功能特点
+# ZLink
 
-- **苹果原生极简风 UI**：采用 iOS 分组圆角卡片、系统语义浅色/纯黑深色色板（`#007AFF` / `#0A84FF`）、平滑滑动分段控制、原生风格列表分隔线与圆润底部弹窗。
-- **保留全部现有功能**：
-  - 扫码 / 剪贴板智能识别导入与多设备并行会话管理
-  - 会话总览面板（按置顶与时间分组、待办徽标、一键跳转）
-  - 自动化中心（闲时任务队列、定时排程与 24 小时表盘）
-  - 权益中心（活动预览与一键领取票券动效）
-  - 用量统计（汇总指标、30 天热力图、模型趋势图与占比分析）
-  - 模型与供应商管理（配额查看、自定义模型/供应商、连通性测试）
-  - 后台保活、电池优化引导、生物识别门禁与推送通知偏好
+**Apple-minimalist mobile companion for ZCode desktop**  
+Encrypted remote sessions, automation schedules, usage telemetry, and native device security.
 
-## 构建
+<p>
+  <a href="https://github.com/luolixmix/zcode-app/releases/latest">
+    <img src="https://img.shields.io/github/v/release/luolixmix/zcode-app?style=flat-square&color=007AFF&label=Release" alt="Latest Release" />
+  </a>
+  <a href="https://github.com/luolixmix/zcode-app/actions/workflows/ci.yml">
+    <img src="https://img.shields.io/github/actions/workflow/status/luolixmix/zcode-app/ci.yml?branch=main&style=flat-square&label=CI" alt="CI Status" />
+  </a>
+  <img src="https://img.shields.io/badge/Flutter-%E2%89%A53.38-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter 3.38+" />
+  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-1C1C1E?style=flat-square" alt="Android and iOS" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/github/license/luolixmix/zcode-app?style=flat-square&color=34C759" alt="MIT License" />
+  </a>
+</p>
 
-环境要求：
+**English** · [简体中文](README.zh-CN.md)
 
-- Flutter ≥ 3.38（Dart ≥ 3.10）
-- JDK 17（Android 构建）
-- Xcode（iOS 构建，需 macOS）
+</div>
+
+---
+
+## Overview
+
+**ZLink** (`com.luolixmix.zlink`) is a community fork and UI redesign of [pjpv/zremote](https://github.com/pjpv/zremote).  
+It preserves every upstream protocol, isolated WebView session engine, and background capability while rebuilding the entire Flutter interface in an **Apple Native Minimalist** design system — rounded grouped cards, semantic light & pure-black dark palettes (`#007AFF` / `#0A84FF`), tabular telemetry pills, sliding segmented controls, hairline dividers, and smooth bottom sheets.
+
+## Features
+
+| Area | Capabilities |
+| :--- | :--- |
+| **Apple-Minimalist UI** | Semantic iOS light & OLED dark themes, grouped inset cards, `● Online` status pills, sliding segmented tabs, and native-feeling sheets. |
+| **Multi-Host Pairing** | QR code scanner & smart clipboard URL import, custom device aliases, drag-to-reorder hosts, and isolated WebView sessions per host. |
+| **Session Overview** | Quick session panel grouped by pinned items & recency, live running/done/failed badges, unread counters, and one-tap session jump. |
+| **Automation & Schedule Dial** | Off-peak task queue management, scheduled task controls, and a 24-hour interactive schedule dial. |
+| **Claims & Benefits** | Campaign previews and interactive ticket-claim animation dialogs. |
+| **Usage & Models** | Five-metric telemetry summary, 30-day activity heatmap, model usage breakdown, custom providers & models, and connectivity checks. |
+| **Security, Keep-Alive & Updates** | Biometric app lock (`Face ID` / fingerprint), Android foreground keep-alive service & battery whitelist guidance, granular notifications, and built-in GitHub Releases update checking. |
+
+## Download & Install
+
+Prebuilt packages are published automatically via GitHub Actions on [Releases](https://github.com/luolixmix/zcode-app/releases/latest):
+
+| Platform | Artifact | Installation Notes |
+| :--- | :--- | :--- |
+| **Android** | `zlink-android.apk` | Direct APK install (signed with release keystore if configured, otherwise debug fallback signing). |
+| **iOS** | `zlink-ios-unsigned.ipa` | Unsigned IPA package — sideload with [AltStore](https://altstore.io), [Sideloadly](https://sideloadly.io), or TrollStore using your Apple ID. |
+
+> [!TIP]
+> ZLink includes an in-app **Check for updates** entry in **Settings → About & Updates**. The settings gear badge on the home screen only lights up when a newer GitHub Release is available.
+
+## Build from Source
+
+### Prerequisites
+
+- **Flutter** `>= 3.38` (**Dart** `>= 3.10`)
+- **JDK 17** (for Android builds)
+- **Xcode** on macOS (for iOS builds)
+
+### Commands
 
 ```bash
+# Install packages and generate l10n bindings
 flutter pub get
+flutter gen-l10n
 
-# 静态检查与测试
+# Static analysis & unit/widget test suite
 flutter analyze
 flutter test
 
-# Android
+# Build Android APK
 flutter build apk --release
 
-# iOS（未签名）
+# Build unsigned iOS bundle (macOS)
 flutter build ios --release --no-codesign
 ```
 
-## 开源协议与致谢
+## Project Structure
 
-本项目基于 [pjpv/zremote](https://github.com/pjpv/zremote) 依据 **MIT License** 进行二次开发，详见 [LICENSE](LICENSE)（同时保留 `third_party/` 下各组件原始许可声明）。
+```text
+zcode-app/
+├── lib/
+│   ├── main.dart            # App entry, theme wiring & BiometricGate
+│   ├── theme.dart           # Apple Native Minimalist design tokens (ZT)
+│   ├── ui/                  # Pages, sheets, telemetry pills & schedule dial
+│   ├── state/               # Riverpod notifiers (devices, sessions, updates, keep-alive)
+│   ├── services/            # Encrypted storage, RPC bridge, notifications & update checker
+│   ├── models/              # Device, usage, automation & provider data models
+│   └── l10n/                # English & Simplified Chinese ARB localizations
+├── android/                 # Native Android host & KeepAliveService
+├── ios/                     # Native iOS Runner & AppIcon assets
+├── test/                    # 640+ unit & widget tests
+└── .github/workflows/       # CI checks and automated APK/IPA release pipeline
+```
 
-ZCode 及相关名称与商标归其各自所有者；本项目为社区开源衍生项目，与 Z.ai 无官方关联。
+## License & Acknowledgments
+
+- Licensed under the [MIT License](LICENSE), retaining upstream copyright (`ZRemote contributors`) and third-party notices in `third_party/`.
+- Built upon [pjpv/zremote](https://github.com/pjpv/zremote). Thanks to the upstream maintainers for the underlying ZCode relay protocol and RPC architecture.
+- **Disclaimer**: *ZCode* and related trademarks belong to their respective owners (Z.ai / Zhipu AI). ZLink is an independent community open-source project and has no official affiliation with Z.ai.
