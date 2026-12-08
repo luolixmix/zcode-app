@@ -53,7 +53,7 @@ class ZRemoteApp extends ConsumerWidget {
     final setting = ref.watch(localeSettingProvider);
     final themeSetting = ref.watch(themeModeSettingProvider);
     return MaterialApp(
-      title: 'ZCode',
+      title: 'ZLink',
       debugShowCheckedModeBanner: false,
       theme: ZT.theme(Brightness.light),
       darkTheme: ZT.theme(Brightness.dark),

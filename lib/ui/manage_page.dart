@@ -8,11 +8,9 @@ import '../l10n/app_localizations.dart';
 import '../models/device.dart';
 import '../services/app_settings.dart';
 import '../services/device_import.dart';
-import '../services/keepalive.dart';
 import '../services/link_builder.dart';
-import '../state/app_lifecycle.dart';
+import '../state/app_update.dart';
 import '../state/session_pool.dart';
-import '../state/keepalive.dart';
 import '../state/session_status.dart';
 import '../state/event_feed.dart';
 import '../theme.dart';
@@ -56,7 +54,7 @@ class ManagePage extends ConsumerWidget {
                     ),
                     const SizedBox(width: 10),
                     Text(
-                      'ZCode',
+                      'ZLink',
                       style: TextStyle(
                         fontSize: 22,
                         fontWeight: FontWeight.w700,
@@ -987,7 +985,7 @@ class _TopologyFigure extends StatelessWidget {
             ],
           ),
         ),
-        node(Icons.phone_iphone, 'ZCode', accent: true),
+        node(Icons.phone_iphone, 'ZLink', accent: true),
       ],
     );
   }
@@ -1594,47 +1592,16 @@ class _DeviceCard extends ConsumerWidget {
   }
 }
 
-class _SettingsGear extends ConsumerStatefulWidget {
+class _SettingsGear extends ConsumerWidget {
   const _SettingsGear();
 
   @override
-  ConsumerState<_SettingsGear> createState() => _SettingsGearState();
-}
+  Widget build(BuildContext context, WidgetRef ref) {
+    final hasUpdate = ref.watch(appUpdateProvider.select((s) => s.hasUpdate));
+    final l10n = AppLocalizations.of(context)!;
 
-class _SettingsGearState extends ConsumerState<_SettingsGear> {
-  bool _risk = false;
-
-  @override
-  void initState() {
-    super.initState();
-    _refresh();
-  }
-
-  Future<void> _refresh() async {
-    final risk = await _computeRisk();
-    if (mounted) setState(() => _risk = risk);
-  }
-
-  Future<bool> _computeRisk() async {
-    if (ref.read(deviceListProvider).isEmpty) return false;
-    if (!ref.read(keepAliveEnabledProvider)) return true;
-    final service = KeepAliveService.instance;
-    final results = await Future.wait([
-      service.isBatteryIgnored,
-      service.isBlocked,
-    ]);
-    return !results[0] || results[1];
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    ref.listen(keepAliveEnabledProvider, (_, _) => _refresh());
-    ref.listen(appLifecycleProvider, (prev, next) {
-      if (next == AppLifecycleState.resumed) _refresh();
-    });
-
-        return IconButton(
-      tooltip: AppLocalizations.of(context)!.settingsEntryTitle,
+    return IconButton(
+      tooltip: l10n.settingsEntryTitle,
       onPressed: () => Navigator.of(
         context,
       ).push(MaterialPageRoute<void>(builder: (_) => const SettingsPage())),
@@ -1646,7 +1613,7 @@ class _SettingsGearState extends ConsumerState<_SettingsGear> {
             size: 22,
             color: context.zt.textLo,
           ),
-          if (_risk)
+          if (hasUpdate)
             Positioned(
               top: 0,
               right: 0,

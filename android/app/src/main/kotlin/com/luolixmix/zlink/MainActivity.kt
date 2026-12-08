@@ -1,4 +1,4 @@
-package com.luolixmix.zcode
+package com.luolixmix.zlink
 
 import android.content.Context
 import android.content.Intent

@@ -1,6 +1,6 @@
-# zcode-app
+# ZLink (`zcode-app`)
 
-基于 [pjpv/zremote](https://github.com/pjpv/zremote) 二次开发的 ZCode 桌面端远程控制伴侣 App：保留上游全部功能与底层通信能力，将全套界面重构为**苹果原生极简风（Apple Native Minimalist）**。
+基于 [pjpv/zremote](https://github.com/pjpv/zremote) 二次开发的 **ZLink**（ZCode 桌面端远程控制伴侣 App）：保留上游全部功能与底层通信能力，将全套界面重构为**苹果原生极简风（Apple Native Minimalist）**。
 
 ## 界面与功能特点
 

@@ -328,7 +328,7 @@ class _ClaimTicketDialogState extends State<ClaimTicketDialog>
                                 ),
                                 const SizedBox(width: 6),
                                 Text(
-                                  'ZCode',
+                                  'ZLink',
                                   style: TextStyle(
                                     fontSize: 11.5,
                                     fontWeight: FontWeight.w600,

@@ -177,7 +177,7 @@ void main() {
     expect(find.text('GLM-4.6 3亿 Tokens'), findsOneWidget);
     expect(find.textContaining('每日'), findsOneWidget);
     expect(find.textContaining('有效期至'), findsOneWidget);
-    expect(find.text('ZCode'), findsOneWidget);
+    expect(find.text('ZLink'), findsOneWidget);
     expect(find.byIcon(Icons.replay), findsOneWidget);
     expect(find.byIcon(Icons.share), findsNothing);
     expect(find.byType(CustomPaint), findsWidgets);
@@ -465,7 +465,7 @@ void main() {
     expect(find.byType(CustomPaint), findsWidgets);
     expect(find.byIcon(Icons.replay), findsOneWidget);
     expect(find.byIcon(Icons.share), findsNothing);
-    expect(find.text('ZCode'), findsOneWidget);
+    expect(find.text('ZLink'), findsOneWidget);
   });
 
   testWidgets('票券：disableAnimations 静态直显（一帧即完成态，无入场动画）', (tester) async {

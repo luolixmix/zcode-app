@@ -171,46 +171,42 @@ class ZrTelemetryBanner extends StatelessWidget {
             color: zt.textLo,
           ),
         ),
-        const SizedBox(height: 4),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          crossAxisAlignment: CrossAxisAlignment.baseline,
-          textBaseline: TextBaseline.alphabetic,
-          children: [
-            if (item.ledColor != null) ...[
-              Padding(
-                padding: const EdgeInsets.only(right: 6),
-                child: Container(
-                  width: 7,
-                  height: 7,
-                  decoration: BoxDecoration(
-                    shape: BoxShape.circle,
-                    color: item.ledColor,
-                  ),
-                ),
-              ),
-            ],
-            Text(
-              item.value,
-              style: zrTabular(
-                fontSize: 20,
-                weight: FontWeight.w700,
-                letterSpacing: -0.4,
-                color: zt.textHi,
-              ),
-            ),
-            if (item.unit != null) ...[
-              const SizedBox(width: 4),
+        const SizedBox(height: 6),
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
               Text(
-                item.unit!,
-                style: TextStyle(
-                  fontSize: 12,
-                  fontWeight: FontWeight.w500,
-                  color: item.unitColor ?? zt.textLo,
+                item.value,
+                style: zrTabular(
+                  fontSize: 20,
+                  weight: FontWeight.w700,
+                  letterSpacing: -0.4,
+                  color: zt.textHi,
                 ),
               ),
+              if (item.unit != null) ...[
+                const SizedBox(width: 6),
+                if (item.ledColor != null)
+                  ZrStatusChip(
+                    label: item.unit!,
+                    color: item.ledColor!,
+                    withLed: true,
+                  )
+                else
+                  Text(
+                    item.unit!,
+                    style: TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w500,
+                      color: item.unitColor ?? zt.textLo,
+                    ),
+                  ),
+              ],
             ],
-          ],
+          ),
         ),
       ],
     );

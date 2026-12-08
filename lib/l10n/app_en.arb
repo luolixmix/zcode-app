@@ -42,7 +42,7 @@
   "scannerHint": "Encrypted relay connects after scanning",
   "scannerReplaceHint": "Scan the new QR from desktop",
   "scannerPermTitle": "Camera unavailable",
-  "scannerPermBody": "Scanning needs camera access. Allow it for ZCode in system settings, then come back.",
+  "scannerPermBody": "Scanning needs camera access. Allow it for ZLink in system settings, then come back.",
   "scannerPermOpenSettings": "Open settings",
   "invalidQr": "Not a valid remote-control QR code (missing sid, or legacy link missing hash)",
   "importDuplicate": "\"{name}\" already imported; switched to it",
@@ -72,14 +72,14 @@
   "sessionTimeMinutes": "{n}m",
   "sessionTimeHours": "{n}h",
   "sessionTimeDays": "{n}d",
-  "lockTitle": "ZCode",
+  "lockTitle": "ZLink",
   "lockActionPrimary": "Tap face / fingerprint to unlock",
   "lockActionFallback": "or use screen lock password",
   "lockFooter": "Credentials encrypted on this device",
   "unlockButton": "Unlock",
-  "unlockReason": "Verify to unlock ZCode",
-  "biometricEnableReason": "Verify to turn on the ZCode biometric lock",
-  "biometricDisableReason": "Verify to turn off the ZCode biometric lock",
+  "unlockReason": "Verify to unlock ZLink",
+  "biometricEnableReason": "Verify to turn on the ZLink biometric lock",
+  "biometricDisableReason": "Verify to turn off the ZLink biometric lock",
   "biometricUnavailableToast": "No biometrics or screen lock configured on this device",
   "biometricNoLockToast": "No usable screen lock on this device; can't enable",
   "biometricForceDisabledToast": "No usable screen lock remains — lock force-disabled to prevent lockout",
@@ -1315,5 +1315,101 @@
   "modelModelDeleteFailed": "Failed to delete model",
   "@modelModelDeleteFailed": {
     "description": "Toast when model delete failed"
+  },
+  "keepAliveRecommendedBadge": "Turn on",
+  "@keepAliveRecommendedBadge": {
+    "description": "Badge shown in Settings when background keep-alive is disabled"
+  },
+  "batteryNotExemptBadge": "Action needed",
+  "@batteryNotExemptBadge": {
+    "description": "Badge shown in Settings when battery optimization is not exempt"
+  },
+  "sectionAboutUpdate": "About & Updates",
+  "@sectionAboutUpdate": {
+    "description": "Settings section heading for app version & update check"
+  },
+  "checkUpdateTitle": "Check for updates",
+  "@checkUpdateTitle": {
+    "description": "Settings row title for update check"
+  },
+  "checkUpdateIdle": "Current version v{version}",
+  "@checkUpdateIdle": {
+    "description": "Settings update row subtitle before checking",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateChecking": "Checking GitHub Releases…",
+  "@checkUpdateChecking": {
+    "description": "Settings update row subtitle while checking"
+  },
+  "checkUpdateUpToDate": "Up to date (v{version})",
+  "@checkUpdateUpToDate": {
+    "description": "Settings update row subtitle when already on latest",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateAvailable": "New version v{version} available",
+  "@checkUpdateAvailable": {
+    "description": "Settings update row subtitle when a newer version exists",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateError": "Check failed — tap to retry",
+  "@checkUpdateError": {
+    "description": "Settings update row subtitle when check fails"
+  },
+  "updateAvailableBadge": "New",
+  "@updateAvailableBadge": {
+    "description": "Short badge on update row when a newer release exists"
+  },
+  "updateSheetTitle": "Update available",
+  "@updateSheetTitle": {
+    "description": "Title of release update bottom sheet"
+  },
+  "updateVersionCompare": "Current v{current} -> Latest v{latest}",
+  "@updateVersionCompare": {
+    "description": "Version comparison line inside update bottom sheet",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloadButton": "Download update",
+  "@updateDownloadButton": {
+    "description": "Primary button in update bottom sheet"
+  },
+  "updateRecheckButton": "Check again",
+  "@updateRecheckButton": {
+    "description": "Secondary button in update bottom sheet"
+  },
+  "updateNoNotes": "No release notes provided.",
+  "@updateNoNotes": {
+    "description": "Fallback release notes in update bottom sheet"
+  },
+  "updateAlreadyLatestToast": "Already on the latest version (v{version})",
+  "@updateAlreadyLatestToast": {
+    "description": "Toast shown after manual check finds no newer release",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateCheckFailedToast": "Failed to check for updates. Please check your network and try again.",
+  "@updateCheckFailedToast": {
+    "description": "Toast shown when manual update check fails"
   }
 }

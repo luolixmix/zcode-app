@@ -209,7 +209,7 @@
   "@scannerPermTitle": {
     "description": "Scanner permission denied error title"
   },
-  "scannerPermBody": "扫码导入需要相机权限。请在系统设置中允许 ZCode 使用相机后返回。",
+  "scannerPermBody": "扫码导入需要相机权限。请在系统设置中允许 ZLink 使用相机后返回。",
   "@scannerPermBody": {
     "description": "Scanner permission denied error body"
   },
@@ -354,7 +354,7 @@
       }
     }
   },
-  "lockTitle": "ZCode",
+  "lockTitle": "ZLink",
   "@lockTitle": {
     "description": "Biometric lock screen heading (brand name)"
   },
@@ -374,15 +374,15 @@
   "@unlockButton": {
     "description": "Biometric lock screen button (legacy, kept for compatibility)"
   },
-  "unlockReason": "验证以解锁 ZCode",
+  "unlockReason": "验证以解锁 ZLink",
   "@unlockReason": {
     "description": "localizedReason passed to system biometric prompt for unlocking"
   },
-  "biometricEnableReason": "验证以开启 ZCode 生物识别锁",
+  "biometricEnableReason": "验证以开启 ZLink 生物识别锁",
   "@biometricEnableReason": {
     "description": "localizedReason when toggling the lock on"
   },
-  "biometricDisableReason": "验证以关闭 ZCode 生物识别锁",
+  "biometricDisableReason": "验证以关闭 ZLink 生物识别锁",
   "@biometricDisableReason": {
     "description": "localizedReason when toggling the lock off"
   },
@@ -2050,5 +2050,101 @@
   "modelModelDeleteFailed": "模型删除失败",
   "@modelModelDeleteFailed": {
     "description": "Toast when model delete failed"
+  },
+  "keepAliveRecommendedBadge": "建议开启",
+  "@keepAliveRecommendedBadge": {
+    "description": "Badge shown in Settings when background keep-alive is disabled"
+  },
+  "batteryNotExemptBadge": "未豁免",
+  "@batteryNotExemptBadge": {
+    "description": "Badge shown in Settings when battery optimization is not exempt"
+  },
+  "sectionAboutUpdate": "版本与更新",
+  "@sectionAboutUpdate": {
+    "description": "Settings section heading for app version & update check"
+  },
+  "checkUpdateTitle": "检查更新",
+  "@checkUpdateTitle": {
+    "description": "Settings row title for update check"
+  },
+  "checkUpdateIdle": "当前版本 v{version}",
+  "@checkUpdateIdle": {
+    "description": "Settings update row subtitle before checking",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateChecking": "正在检查新版本…",
+  "@checkUpdateChecking": {
+    "description": "Settings update row subtitle while checking"
+  },
+  "checkUpdateUpToDate": "已是最新版本（v{version}）",
+  "@checkUpdateUpToDate": {
+    "description": "Settings update row subtitle when already on latest",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateAvailable": "发现新版本 v{version}",
+  "@checkUpdateAvailable": {
+    "description": "Settings update row subtitle when a newer version exists",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "checkUpdateError": "检查失败，轻触重试",
+  "@checkUpdateError": {
+    "description": "Settings update row subtitle when check fails"
+  },
+  "updateAvailableBadge": "有新版",
+  "@updateAvailableBadge": {
+    "description": "Short badge on update row when a newer release exists"
+  },
+  "updateSheetTitle": "发现新版本",
+  "@updateSheetTitle": {
+    "description": "Title of release update bottom sheet"
+  },
+  "updateVersionCompare": "当前 v{current} -> 最新 v{latest}",
+  "@updateVersionCompare": {
+    "description": "Version comparison line inside update bottom sheet",
+    "placeholders": {
+      "current": {
+        "type": "String"
+      },
+      "latest": {
+        "type": "String"
+      }
+    }
+  },
+  "updateDownloadButton": "前往下载更新",
+  "@updateDownloadButton": {
+    "description": "Primary button in update bottom sheet"
+  },
+  "updateRecheckButton": "重新检查",
+  "@updateRecheckButton": {
+    "description": "Secondary button in update bottom sheet"
+  },
+  "updateNoNotes": "暂无详细更新说明。",
+  "@updateNoNotes": {
+    "description": "Fallback release notes in update bottom sheet"
+  },
+  "updateAlreadyLatestToast": "当前已是最新版本（v{version}）",
+  "@updateAlreadyLatestToast": {
+    "description": "Toast shown after manual check finds no newer release",
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "updateCheckFailedToast": "检查更新失败，请检查网络连接后重试",
+  "@updateCheckFailedToast": {
+    "description": "Toast shown when manual update check fails"
   }
 }

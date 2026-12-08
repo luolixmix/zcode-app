@@ -23,8 +23,8 @@ void main() {
         .setMockMethodCallHandler(
           packageInfoChannel,
           (call) async => {
-            'appName': 'ZCode',
-            'packageName': 'com.luolixmix.zcode',
+            'appName': 'ZLink',
+            'packageName': 'com.luolixmix.zlink',
             'version': '1.4.0',
             'buildNumber': '7',
             'buildSignature': '',

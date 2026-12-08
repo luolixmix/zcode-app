@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
 import '../services/notifier.dart';
+import '../state/app_update.dart';
 import '../state/event_feed.dart';
 import '../state/keepalive.dart';
 import '../state/session_pool.dart';
@@ -23,6 +24,11 @@ class _AppShellState extends ConsumerState<AppShell> {
     super.initState();
     NotificationTap.bind((deviceId) => _jumpTo(deviceId));
     NotifierService.instance.setLockScreenRedact(ref.read(biometricProvider));
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (mounted) {
+        ref.read(appUpdateProvider.notifier).checkSilentlyIfNeeded();
+      }
+    });
   }
 
   @override
