@@ -56,7 +56,7 @@ class ManagePage extends ConsumerWidget {
                     ),
                     const SizedBox(width: 10),
                     Text(
-                      'ZRemote',
+                      'ZCode',
                       style: TextStyle(
                         fontSize: 22,
                         fontWeight: FontWeight.w700,
@@ -987,7 +987,7 @@ class _TopologyFigure extends StatelessWidget {
             ],
           ),
         ),
-        node(Icons.phone_iphone, 'ZRemote', accent: true),
+        node(Icons.phone_iphone, 'ZCode', accent: true),
       ],
     );
   }

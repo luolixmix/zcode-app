@@ -1,4 +1,4 @@
-package com.pjpv.zremote
+package com.luolixmix.zcode
 
 import android.annotation.SuppressLint
 import android.app.Notification
@@ -142,7 +142,7 @@ class KeepAliveService : Service() {
             Notification.Builder(this)
         }
         return builder
-            .setContentTitle("ZRemote 后台守护中")
+            .setContentTitle("ZCode 后台守护中")
             .setContentText("正在保持会话监控与事件通知")
             .setSmallIcon(R.drawable.ic_notification)
             .setContentIntent(contentIntent)

@@ -1,4 +1,4 @@
-package com.pjpv.zremote
+package com.luolixmix.zcode
 
 import android.content.Context
 import android.content.Intent

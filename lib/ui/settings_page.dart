@@ -592,7 +592,7 @@ class _VersionFooter extends StatelessWidget {
   const _VersionFooter();
 
   static final _info = PackageInfo.fromPlatform();
-  static const _repoUrl = 'https://github.com/pjpv/zremote';
+  static const _repoUrl = 'https://github.com/luolixmix/zcode-app';
 
   Future<void> _openRepo() async {
     try {
@@ -622,7 +622,7 @@ class _VersionFooter extends StatelessWidget {
                   textBaseline: TextBaseline.alphabetic,
                   children: [
                     Text(
-                      'ZRemote',
+                      'ZCode',
                       style: TextStyle(
                         fontSize: 15,
                         fontWeight: FontWeight.w600,
@@ -656,7 +656,7 @@ class _VersionFooter extends StatelessWidget {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         Text(
-                          '${AppLocalizations.of(context)!.repoPrefix}: github.com/pjpv/zremote',
+                          '${AppLocalizations.of(context)!.repoPrefix}: github.com/luolixmix/zcode-app',
                           style: TextStyle(
                             fontSize: 12.5,
                             fontWeight: FontWeight.w500,

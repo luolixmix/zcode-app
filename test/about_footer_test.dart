@@ -23,8 +23,8 @@ void main() {
         .setMockMethodCallHandler(
           packageInfoChannel,
           (call) async => {
-            'appName': 'ZRemote',
-            'packageName': 'com.pjpv.zremote',
+            'appName': 'ZCode',
+            'packageName': 'com.luolixmix.zcode',
             'version': '1.4.0',
             'buildNumber': '7',
             'buildSignature': '',
@@ -64,13 +64,13 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    final repoLink = find.textContaining('github.com/pjpv/zremote');
+    final repoLink = find.textContaining('github.com/luolixmix/zcode-app');
     await tester.tap(repoLink);
     await tester.pump();
 
     expect(launches, hasLength(1));
     expect(launches.single.method, 'launch');
-    expect(launches.single.arguments['url'], 'https://github.com/pjpv/zremote');
+    expect(launches.single.arguments['url'], 'https://github.com/luolixmix/zcode-app');
     expect(launches.single.arguments['useWebView'], isFalse);
 
     TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger
