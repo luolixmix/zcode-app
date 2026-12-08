@@ -1411,5 +1411,13 @@
   "updateCheckFailedToast": "Failed to check for updates. Please check your network and try again.",
   "@updateCheckFailedToast": {
     "description": "Toast shown when manual update check fails"
+  },
+  "telemetryStatusClear": "All clear",
+  "@telemetryStatusClear": {
+    "description": "Telemetry card right pill when unread count is 0"
+  },
+  "telemetryStatusPending": "Pending",
+  "@telemetryStatusPending": {
+    "description": "Telemetry card right pill when unread items exist"
   }
 }

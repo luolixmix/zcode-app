@@ -148,7 +148,7 @@ class ZrTelemetryBanner extends StatelessWidget {
             if (i > 0)
               Container(
                 width: 0.5,
-                height: 28,
+                height: 44,
                 margin: const EdgeInsets.symmetric(horizontal: 10),
                 color: zt.hairline,
               ),
@@ -161,7 +161,9 @@ class ZrTelemetryBanner extends StatelessWidget {
 
   Widget _item(BuildContext context, ZrTelemetryItem item) {
     final zt = context.zt;
+    final pillColor = item.ledColor ?? item.unitColor ?? zt.textLo;
     return Column(
+      mainAxisSize: MainAxisSize.min,
       children: [
         Text(
           item.label,
@@ -172,42 +174,23 @@ class ZrTelemetryBanner extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 6),
-        FittedBox(
-          fit: BoxFit.scaleDown,
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              Text(
-                item.value,
-                style: zrTabular(
-                  fontSize: 20,
-                  weight: FontWeight.w700,
-                  letterSpacing: -0.4,
-                  color: zt.textHi,
-                ),
-              ),
-              if (item.unit != null) ...[
-                const SizedBox(width: 6),
-                if (item.ledColor != null)
-                  ZrStatusChip(
-                    label: item.unit!,
-                    color: item.ledColor!,
-                    withLed: true,
-                  )
-                else
-                  Text(
-                    item.unit!,
-                    style: TextStyle(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w500,
-                      color: item.unitColor ?? zt.textLo,
-                    ),
-                  ),
-              ],
-            ],
+        Text(
+          item.value,
+          style: zrTabular(
+            fontSize: 24,
+            weight: FontWeight.w700,
+            letterSpacing: -0.5,
+            color: zt.textHi,
           ),
         ),
+        if (item.unit != null) ...[
+          const SizedBox(height: 8),
+          ZrStatusChip(
+            label: item.unit!,
+            color: pillColor,
+            withLed: true,
+          ),
+        ],
       ],
     );
   }

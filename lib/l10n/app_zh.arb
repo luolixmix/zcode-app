@@ -2146,5 +2146,13 @@
   "updateCheckFailedToast": "检查更新失败，请检查网络连接后重试",
   "@updateCheckFailedToast": {
     "description": "Toast shown when manual update check fails"
+  },
+  "telemetryStatusClear": "无待办",
+  "@telemetryStatusClear": {
+    "description": "Telemetry card right pill when unread count is 0"
+  },
+  "telemetryStatusPending": "待处理",
+  "@telemetryStatusPending": {
+    "description": "Telemetry card right pill when unread items exist"
   }
 }

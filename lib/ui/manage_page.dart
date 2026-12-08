@@ -1004,6 +1004,10 @@ class _TelemetryBanner extends ConsumerWidget {
     final online = devices
         .where((d) => statuses[d.id] == SessionStatus.live)
         .length;
+    final anyConnecting = devices.any(
+      (d) =>
+          statuses[d.id] == null || statuses[d.id] == SessionStatus.loading,
+    );
     final unread = [
       for (final d in devices) feeds[d.id]?.unread ?? 0,
     ].fold(0, (a, b) => a + b);
@@ -1011,21 +1015,26 @@ class _TelemetryBanner extends ConsumerWidget {
     final onlineValue = (online > 0 && online < devices.length)
         ? '$online/${devices.length}'
         : (online == 0 && devices.isNotEmpty ? '0/${devices.length}' : '$online');
+    final (onlineLabel, onlineColor) = switch ((online > 0, anyConnecting)) {
+      (true, _) => (l10n.chipOnline, context.zt.live),
+      (false, true) => (l10n.statusConnecting, context.zt.warn),
+      (false, false) => (l10n.chipOffline, context.zt.danger),
+    };
     return ZrTelemetryBanner(
       items: [
         ZrTelemetryItem(
           label: l10n.telemetryBound,
           value: onlineValue,
-          unit: l10n.telemetryOnlineUnit,
-          unitColor: online > 0 ? context.zt.live : context.zt.textLo,
-          ledColor: online > 0 ? context.zt.live : context.zt.warn,
+          unit: onlineLabel,
+          ledColor: onlineColor,
         ),
         ZrTelemetryItem(
           label: l10n.telemetryUnread,
           value: '$unread',
-          unit: l10n.telemetryUnreadUnit,
-          unitColor: unread > 0 ? context.zt.accent : context.zt.textLo,
-          ledColor: unread > 0 ? context.zt.warn : null,
+          unit: unread > 0
+              ? l10n.telemetryStatusPending
+              : l10n.telemetryStatusClear,
+          ledColor: unread > 0 ? context.zt.warn : context.zt.textLo,
         ),
       ],
     );

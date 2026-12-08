@@ -161,7 +161,7 @@ void main() {
   });
 
   group('UI：状态胶囊、设置红点与保活内联提示', () {
-    testWidgets('ZrTelemetryBanner 使用 ZrStatusChip 渲染带圆点的状态胶囊', (
+    testWidgets('ZrTelemetryBanner 上下对称渲染双侧状态胶囊', (
       tester,
     ) async {
       await tester.pumpWidget(
@@ -172,14 +172,15 @@ void main() {
               items: const [
                 ZrTelemetryItem(
                   label: '设备',
-                  value: '1/1',
-                  unit: '台在线',
+                  value: '1',
+                  unit: '在线',
                   ledColor: Color(0xFF34C759),
                 ),
                 ZrTelemetryItem(
                   label: '未读提醒',
                   value: '0',
-                  unit: '条待审批',
+                  unit: '无待办',
+                  ledColor: Color(0xFF8E8E93),
                 ),
               ],
             ),
@@ -187,11 +188,11 @@ void main() {
         ),
       );
 
-      expect(find.byType(ZrStatusChip), findsOneWidget);
-      expect(find.text('1/1'), findsOneWidget);
-      expect(find.text('台在线'), findsOneWidget);
+      expect(find.byType(ZrStatusChip), findsNWidgets(2));
+      expect(find.text('1'), findsOneWidget);
+      expect(find.text('在线'), findsOneWidget);
       expect(find.text('0'), findsOneWidget);
-      expect(find.text('条待审批'), findsOneWidget);
+      expect(find.text('无待办'), findsOneWidget);
     });
 
     testWidgets('首页设置齿轮：保活关闭时不亮红点，仅在检测到新版本时亮红点', (
